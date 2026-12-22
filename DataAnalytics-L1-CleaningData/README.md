@@ -60,6 +60,12 @@ Cafe Sales - Dirty Data for Cleaning Training
 Author: Ahmed Mohamed
 Source: Kaggle
 https://www.kaggle.com/datasets/ahmedmohamed2003/cafe-sales-dirty-data-for-cleaning-training
+Dataset Licence: CC BY-SA 4.0
+
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The cleaned dataset is a modified version of the original
+dataset and is distributed under the same licence.
 
 ## Author
 Singh Aryan Ajaykumar
